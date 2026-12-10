@@ -17,6 +17,9 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: fixed;
+  top: 0;
+  width: 99%;
 }
 
 .navbar a {
@@ -24,7 +27,32 @@ header {
   font-size: 35px;
   text-decoration: none;
   margin-right: 20px;
+  transition: all 0.5s ease;
 }
 
 .navbar a:hover {
+  color: black;
+}
+
+footer {
+  font-size: 30px;
+  background-color: blue;
+  border-radius: 10px;
+  width: 98.5%;
+  padding: 20px;
+  bottom: 0px;
+  color: aqua;
+  margin-top: 50px;
+}
+
+.Home-s {
+  background-image: url(../images/hero.png);
+  background-size: cover;
+  height: 100vh;
+  width: 100%;
+}
+
+.hm {
+  text-align: center;
+  margin-top: 50px;
 }
