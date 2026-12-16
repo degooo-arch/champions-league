@@ -106,6 +106,7 @@ section {
   text-align: center;
   font-size: 550%;
   color: #1765b5;
+  font-weight: 600;
 }
 
 .clubs-c {
@@ -195,6 +196,7 @@ section {
   color: blue;
   text-align: center;
   margin-bottom: 25px;
+  font-weight: 600;
 }
 
 .news-text {
@@ -246,6 +248,62 @@ section {
 
 .news-btn:hover {
   transform: scale(1.1);
+}
+
+.rev-t {
+  font-size: 65px;
+  text-align: center;
+  color: #1765b5;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.rev-card img {
+  border-radius: 60%;
+  height: 20vh;
+  width: 10vw;
+}
+
+.rev-card {
+  background-color: #10243d;
+  padding: 20px;
+  line-height: 1.2;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.rev-name {
+  font-size: 40px;
+  color: #ffffff;
+}
+
+.rev-text {
+  font-size: 20px;
+  color: #b8c7d9;
+}
+
+.rev-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+.stars {
+  color: #fff;
+  font-size: 35px;
+  font-weight: 600;
+}
+.fa-star {
+  color: gold;
+  font-weight: 600;
+}
+
+.stars {
+  text-align: end;
 }
 
 @keyframes keyframe {
