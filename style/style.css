@@ -307,6 +307,80 @@ section {
   text-align: end;
 }
 
+.contact-text {
+  font-size: 25px;
+  color: #1765b5;
+  line-height: 1.2;
+}
+
+.contact-h1,
+.contact-h2 {
+  font-size: 45px;
+  font-weight: 600;
+}
+
+.contact-h1 {
+  margin-bottom: 20px;
+}
+
+.contact-h2 {
+  margin-top: 20px;
+}
+
+.contact-div {
+  display: flex;
+  gap: 100px;
+}
+
+.contact-texts {
+  display: flex;
+  flex-direction: column;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 50%;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  padding: 65px;
+  border-radius: 10px;
+}
+
+.form-t {
+  font-size: 45px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #1765b5;
+}
+
+input,
+textarea {
+  padding: 6px;
+  width: 100%;
+  border-radius: 5px;
+  border: 1.5px solid #1765b5;
+  cursor: pointer;
+}
+
+.contact-btn {
+  font-size: 15px;
+  width: 14%;
+  padding: 6px;
+  border-radius: 5px;
+  border: 2px solid #10243d;
+  background-color: greenyellow;
+  color: #10243d;
+}
+
+.contact-sec {
+  flex: 1;
+}
+
 @keyframes keyframe {
   0% {
     opacity: 0;
