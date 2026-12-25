@@ -1,1 +1,76 @@
+@media (max-width: 1024px) {
+  header {
+    width: 100%;
+    flex-direction: column;
+  }
+  .hm {
+    display: none;
+  }
+  .hb {
+    position: absolute;
+    top: 700px;
+    left: 450px;
+  }
+  .clubs-c {
+    grid-template-columns: 1fr 1fr;
+  }
+  .news {
+    flex-direction: column-reverse;
+  }
+  .news img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 0px;
+  }
+  .rev-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .rev-card img {
+    width: 45%;
+  }
+  .contact-div {
+    flex-direction: column;
+  }
+  .contact-div form {
+    width: 100%;
+  }
+}
 
+@media (max-width: 768px) {
+  .hb {
+    top: 800px;
+    left: 330px;
+  }
+  .clubs-c {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .rev-cards {
+    grid-template-columns: 1fr;
+  }
+  .rev-card img {
+    width: 30%;
+  }
+}
+
+@media (max-width: 576px) {
+  header {
+    line-height: 1.2;
+  }
+  .hb {
+    top: 550px;
+    left: 225px;
+  }
+  .clubtt {
+    font-size: 60px;
+  }
+  .news {
+    width: 90%;
+  }
+  .rev-card img {
+    width: 32%;
+  }
+  .contact-btn {
+    width: 30%;
+  }
+}
