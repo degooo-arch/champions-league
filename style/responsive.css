@@ -3,14 +3,7 @@
     width: 100%;
     flex-direction: column;
   }
-  .hm {
-    display: none;
-  }
-  .hb {
-    position: absolute;
-    top: 700px;
-    left: 450px;
-  }
+
   .clubs-c {
     grid-template-columns: 1fr 1fr;
   }
@@ -37,6 +30,9 @@
 }
 
 @media (max-width: 768px) {
+  .navbar a {
+    font-size: 30px;
+  }
   .hb {
     top: 800px;
     left: 330px;
@@ -51,9 +47,21 @@
   .rev-card img {
     width: 30%;
   }
+  footer {
+    font-size: 35px;
+  }
+  .contact-btn {
+    width: 25%;
+  }
+  .clubtt {
+    font-size: 55px;
+  }
 }
 
 @media (max-width: 576px) {
+  .navbar a {
+    font-size: 22px;
+  }
   header {
     line-height: 1.2;
   }
@@ -72,5 +80,8 @@
   }
   .contact-btn {
     width: 30%;
+  }
+  footer {
+    font-size: 25px;
   }
 }
